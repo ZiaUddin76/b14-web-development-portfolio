@@ -25,7 +25,7 @@ nav {
     text-decoration: none;
     color: #575757;
     font-weight: normal;
-    font-size: 16;
+    font-size: 16px;
 }
 
 .logo {
@@ -38,7 +38,7 @@ nav {
     display: flex;
     flex-direction: column;
     font-weight: bold;
-    font-size: 20;
+    font-size: 20px;
 }
 
 .logo-text p {
@@ -57,5 +57,40 @@ nav {
     cursor: pointer;
 }
 .reg-btn:hover{
-    background-color: rgb(18, 18, 119);
+    background-color: rgb(18, 18, 119);;
 }
+
+.banner{
+    background-image: url(./assets/banner.jpg);
+    min-height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    /* align-items: center; */
+}
+
+.banner-content{
+    color: white;
+    text-align: center;
+}
+
+.banner-content h1{
+    font-size: 60px;
+    margin-top: 100px;
+}
+
+.banner-content p{
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    margin-bottom: 30px;
+}
+
+.banner-content .reg-btn{
+    margin-top: 190px;
+    padding: 20px 50px;
+    font-size: 18px;
+}
+
+
