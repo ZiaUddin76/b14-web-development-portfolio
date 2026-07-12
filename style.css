@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    padding: 0 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #575757;
+    font-weight: normal;
+    font-size: 16;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    font-size: 20;
+}
+
+.logo-text p {
+    margin: 0;
+    font-weight: bold;
+    /* line height */
+}
+
+.reg-btn {
+    font-weight: bold;
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.reg-btn:hover{
+    background-color: rgb(18, 18, 119);
+}
