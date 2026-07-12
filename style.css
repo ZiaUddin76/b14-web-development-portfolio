@@ -149,3 +149,28 @@ nav {
     font-size: 14px;
     
 }
+
+
+/* Pricing section */
+
+.pricing-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+
+}
+
+
+.pricing h2{
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 10px;
+    
+}
+.price-date{
+    font-size: 11px;
+    text-align: center;
+    color: #575757;
+    
+
+}
