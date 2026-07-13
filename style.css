@@ -153,11 +153,31 @@ nav {
 
 /* Pricing section */
 
+.pricing{
+    padding: 80px 0;
+}
+
 .pricing-grid{
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 30px;
 
+}
+
+.first-price-card, .second-price-card, .third-price-card{
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #c9c9c9;
+}
+
+
+.second-price-card{
+    background-color: #0D1B2A;
+    color: white;
+}
+
+.third-price-card{
+    background-color: #F8F9FB;
 }
 
 
@@ -171,6 +191,75 @@ nav {
     font-size: 11px;
     text-align: center;
     color: #575757;
-    
+    margin-bottom: 40px;
+}
 
+
+.plan-name{
+    color: #888888;
+    font-weight: bold;
+    margin-bottom: 0 0 8px;
+}
+
+.second-price-card .plan-name{
+    color: #93C5FD;
+}
+
+.plan-price{
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.plan-duration{
+    color: #888888;
+    margin: 8px 0 28px;
+}
+
+
+.first-price-card ul, .second-price-card ul, .third-price-card ul{
+    border-top: 1px solid #E5E7EB;
+    margin-top: 20px;
+    padding-top: 25px;
+    padding-left: 20px;
+}
+
+
+.first-price-card li::marker, .second-price-card li::marker, .third-price-card li::marker{
+    color: #2563EB;
+}
+
+
+
+.first-price-card li, .second-price-card li, .third-price-card li{
+    margin-bottom: 15px;
+}
+
+
+.pricing .reg-btn{
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+.first-price-card .reg-btn{
+    color: #2563EB;
+    background-color: white;
+    border: 1px solid #2563EB;
+}
+
+.second-price-card .reg-btn{
+    color: white;
+    background-color: #2563EB;
+
+}
+
+.third-price-card .reg-btn{
+    color: black;
+    background-color: white;
+    border: 1px solid black;
 }
