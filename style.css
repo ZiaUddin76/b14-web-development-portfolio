@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    padding: 0 20px;
+    padding: 0 ;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -81,13 +81,14 @@ nav {
 }
 
 .banner-content p{
+    color: #ffffffE6;
     font-size: 20px;
     max-width: 700px;
     margin: 0 auto 30px;
     margin-bottom: 30px;
 }
 
-.banner-content h1, .banner-content p{
+.banner-content h1{
     font-style: italic;
 }
 
@@ -454,3 +455,39 @@ nav {
 /* AI section end */
 
 
+/* Footer section */
+
+footer{
+    padding: 30px 0;
+    background-color: #0D1B2A;
+    width: 100% ;
+    padding: 30ox 0;
+    
+}
+
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-content p{
+    color: #8a8a8a;
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-links{
+    display: flex;
+    gap: 30px;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: #8a8a8a;
+    font-size: 12px;
+}
+
+.footer-links a:hover{
+    color: white;
+}
