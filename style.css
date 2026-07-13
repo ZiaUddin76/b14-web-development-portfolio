@@ -176,6 +176,10 @@ nav {
     color: white;
 }
 
+.second-price-card li{
+    color: #cfc9c9;
+}
+
 .third-price-card{
     background-color: #F8F9FB;
 }
@@ -232,7 +236,12 @@ nav {
 
 
 .first-price-card li, .second-price-card li, .third-price-card li{
+    font-weight: normal;
     margin-bottom: 15px;
+}
+
+.first-price-card li, .third-price-card li{
+    color: #333333;
 }
 
 
