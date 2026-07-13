@@ -1,0 +1,1 @@
+I am building a portfolio website.In this section of the website i need to create something unique which also matches the theme of the design given.Meaning it should be relavent to Devconf 2026.firstly, I need some ideas about the section,like what can we create there.remember to be unique and also match the vibe of the website.
