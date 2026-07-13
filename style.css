@@ -255,6 +255,8 @@ nav {
 
 }
 
+
+
 .first-price-card .reg-btn{
     color: #2563EB;
     background-color: white;
@@ -271,4 +273,17 @@ nav {
     color: black;
     background-color: white;
     border: 1px solid black;
+}
+
+
+.first-price-card .reg-btn:hover{
+    background-color: rgb(214, 214, 214);
+}
+
+.second-price-card .reg-btn:hover{
+    background-color: rgb(18, 18, 119);
+}
+
+.third-price-card .reg-btn:hover{
+    background-color: rgb(214, 214, 214);
 }
